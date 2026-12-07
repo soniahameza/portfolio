@@ -73,8 +73,8 @@ window.SITE_CONTENT = {
     },
     {
       "author": "Client name, role",
-      "project": "Mira Studio",
-      "text": "Placeholder. Paste the client review for this project here: what the task was, how the work went and what changed after launch."
+      "project": "Pixelplex",
+      "text": "cool babe"
     }
   ],
   "plans": [
