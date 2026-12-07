@@ -1,0 +1,81 @@
+/* Editor styles. Same dark look and the same typeface as the site. */
+@font-face{font-family:Switzer;font-weight:400;font-display:swap;src:url(../fonts/switzer-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Switzer;font-weight:500;font-display:swap;src:url(../fonts/switzer-latin-500-normal.woff2) format("woff2")}
+
+:root{
+  color-scheme:dark;
+  --bg:#0c0c0d; --panel:#141416; --field:#1c1c1f; --line:rgba(255,255,255,.13);
+  --ink:#f4f4f2; --soft:#c9c9c6; --mute:#8f8f8c; --blue:#8ec9ff; --blue-ink:#07182a; --bad:#ff9d9d;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 Switzer,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* ---- sign in / first setup ---- */
+.gate{min-height:100%;display:grid;place-items:center;padding:24px 16px}
+.card{width:min(460px,100%);display:flex;flex-direction:column;gap:14px;padding:28px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.card h1{font-weight:500;font-size:26px;letter-spacing:-.03em;line-height:1.1}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.err{color:var(--bad);font-size:14px;min-height:1.45em}
+.linkbtn{align-self:flex-start;color:var(--mute);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:hover{color:var(--ink)}
+
+/* ---- editor layout ---- */
+.app{height:100%;display:grid;grid-template-columns:minmax(360px,470px) minmax(0,1fr)}
+.side{display:flex;flex-direction:column;min-height:0;background:var(--panel);border-right:1px solid var(--line)}
+.side header,.side footer{display:flex;align-items:center;gap:8px;padding:12px 16px}
+.side header{border-bottom:1px solid var(--line)}
+.side header b{font-weight:500;font-size:16px}
+.side footer{border-top:1px solid var(--line)}
+.grow{flex:1}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.tabs button{padding:7px 12px;border-radius:999px;color:var(--mute)}
+.tabs button:hover{color:var(--ink)}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+#body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:14px;padding:16px}
+#pv{width:100%;height:100%;border:0;background:#000}
+h4{font-weight:500;font-size:16px;margin-top:10px}
+.note{color:var(--mute);font-size:14px}
+.note.bad{color:var(--bad)}
+
+/* ---- fields ---- */
+.fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fld>label,.fld>.cap{color:var(--mute);font-size:13px}
+.fld input[type=text],.fld input[type=password],.fld textarea,.fld select{width:100%;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--field);color:var(--ink);font:inherit}
+.fld textarea{resize:vertical;min-height:70px}
+.chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:15px;cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--blue)}
+
+/* ---- lists of items (cases, reviews, ...) ---- */
+.lst{display:flex;flex-direction:column;gap:8px}
+.it{border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
+.it summary{padding:12px 14px;font-weight:500;cursor:pointer}
+.it summary small{font-weight:400;color:var(--blue);margin-left:8px;font-size:13px}
+.it .bd{display:flex;flex-direction:column;gap:12px;padding:4px 14px 14px}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+
+/* ---- buttons ---- */
+.abtn{display:inline-block;align-self:flex-start;padding:8px 13px;border-radius:9px;border:1px solid var(--line);font-size:14px;color:var(--ink);white-space:nowrap;cursor:pointer}
+.abtn:hover{border-color:rgba(255,255,255,.3)}
+.abtn.pri{padding:10px 20px;background:var(--blue);border-color:var(--blue);color:var(--blue-ink);font-weight:500}
+.abtn.warn{color:var(--bad)}
+.abtn:disabled{opacity:.55;cursor:default}
+
+/* ---- image thumbnails ---- */
+.thumbs{display:flex;flex-wrap:wrap;gap:8px}
+.th{position:relative;width:118px;aspect-ratio:16/9;border-radius:7px;overflow:hidden;background:#26262a}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th button{position:absolute;top:3px;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.78);font-size:13px;line-height:1}
+.th .x{right:3px}
+.th .mv{left:3px}
+
+@media (max-width:900px){
+  .app{grid-template-columns:1fr}
+  .side{border-right:0}
+  #pv{display:none}
+}
+@media (max-width:480px){.two{grid-template-columns:1fr}}
