@@ -132,7 +132,7 @@ window.SITE_CONTENT = {
     },
     {
       "label": "Behance",
-      "text": "Sofiya Hameza",
+      "text": "Sonia Hameza",
       "url": "https://www.behance.net/unicorn_0086e4"
     }
   ],
