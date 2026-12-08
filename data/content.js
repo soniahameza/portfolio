@@ -184,7 +184,7 @@ window.SITE_CONTENT = {
       "team": [
         "Already Media, Marketing & PR team"
       ],
-      "link": "",
+      "link": "https://www.behance.net/gallery/251649195/Brand-Identity-Marketing-Assets-Already-Media",
       "linkLabel": "View case on Behance",
       "bg": "#8ec9ff",
       "ink": "#07182a",
@@ -208,7 +208,7 @@ window.SITE_CONTENT = {
       "team": [
         "Poison Drop, independent design concept"
       ],
-      "link": "",
+      "link": "https://www.behance.net/gallery/251812013/Jewelry-E-commerce-Website-UIUX-Design-Poizon-Drop",
       "linkLabel": "View case on Behance",
       "bg": "#1d1d1f",
       "ink": "#f4f4f2",
