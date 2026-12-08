@@ -113,12 +113,12 @@ window.SITE_CONTENT = {
     {
       "label": "Telegram",
       "text": "@prst_sonia",
-      "url": "https://t.me/yourhandle"
+      "url": "https://t.me/prst_sonia"
     },
     {
       "label": "Email",
       "text": "hamezasofiya@gmail.com",
-      "url": "hamezasofiya@gmail.com"
+      "url": " mailto:hamezasofiya@gmail.com"
     },
     {
       "label": "Instagram",
