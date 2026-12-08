@@ -3,7 +3,7 @@ window.SITE_CONTENT = {
   "name": "Sonia Hameza",
   "role": "Brand & Graphic designer",
   "city": "Minsk, Belarus",
-  "hello": "Making Brand identity, graphic design & digital experiences impossible to ignore → meaningful digital experiences only.",
+  "hello": "Making Brand identity, graphic design & digital experiences impossible to ignore → meaningful design only",
   "aboutTitle": "A designer with an eye for details and a mind for ideas",
   "aboutText": "Hi, I am Sonia. I am a Brand & Graphic designer with over 3 years of experience, working at the intersection of visual communication, branding, and digital design. I aim to develop solutions where aesthetics complement functionality, and every detail serves the overarching concept.",
   "stats": [
