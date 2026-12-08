@@ -171,9 +171,9 @@ window.SITE_CONTENT = {
       "cat": "Brand Marketing & Communications",
       "year": "2025-2026",
       "home": true,
-      "cover": "",
+      "cover": "uploads/cover2-0z001l.webp",
       "shots": [],
-      "about": "An ongoing brand marketing project focused on developing and maintaining a consistent visual presence across digital platforms and brand communications. The work covered a wide range of touchpoints, from social media content and advertising creatives to branded merchandise and marketing materials.",
+      "about": "Already Media is a tech-driven affiliate and media company with a team of 300+ people. As the company grew and evolved, its positioning and visual communication needed to grow with it.\n\nThe project focused on refreshing and developing the brand’s visual language for both internal and external communications, creating a more consistent identity across digital platforms, marketing materials and company touchpoints.",
       "done": [
         "Social Media Design",
         "Print production files",
