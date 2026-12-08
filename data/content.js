@@ -151,7 +151,7 @@ window.SITE_CONTENT = {
         "uploads/1-5p6s46.webp",
         "uploads/5-0y0i2x.webp",
         "uploads/8-122j3o.webp",
-        "uploads/6-3s4b4q.webp",
+        "uploads/66-6v702g.webp",
         "uploads/4-1a4h5c.webp",
         "uploads/7-283u41.webp",
         "uploads/9-6q0q0p.webp",
@@ -169,7 +169,7 @@ window.SITE_CONTENT = {
         "Social media",
         "Branded accessories"
       ],
-      "role": "Led the visual identity development from concept to execution. ",
+      "role": "Led the visual identity development from concept to execution",
       "team": [
         "Vespaccino, independent design development"
       ],
