@@ -143,20 +143,23 @@ window.SITE_CONTENT = {
       "cat": "Branding & Visual Identity",
       "year": "2026",
       "home": true,
-      "cover": "",
-      "shots": [],
-      "about": "A branding project for Vespaccino, a lifestyle-oriented Vespa rental brand based in Barcelona. The goal was to create a distinctive visual identity that reflects the brand's relaxed luxury aesthetic, combining the spirit of Italian scooter culture with Barcelona's lifestyle, design and coffee culture.\n\nThe project covered the development of the brand identity from scratch, including logo design and its application across a variety of digital, print and physical brand touchpoints.",
+      "cover": "uploads/cover1-685106.webp",
+      "shots": [
+        "uploads/cover1-73144b.webp"
+      ],
+      "about": "Vespaccino Barcelona is a Vespa rental brand based in Barcelona, offering a collection of custom-painted scooters for exploring the city. Inspired by Italian lifestyle, Dolce Vita aesthetics and the joy of slow travel, the brand combines vintage charm, art and a relaxed Mediterranean mood.",
       "done": [
-        "Logo and identity",
-        "Color and type system",
-        "Print",
-        "Merch"
+        "Brand identity",
+        "Print & merchandise",
+        "Storefront branding",
+        "Social media",
+        "Branded accessories"
       ],
       "role": "Led the visual identity development from concept to execution. ",
       "team": [
         "Vespaccino, independent design development"
       ],
-      "link": "",
+      "link": "https://www.behance.net/gallery/255869327/Branding-for-a-Premium-Vespa-Rental-Vespaccino",
       "linkLabel": "View case on Behance",
       "bg": "#d9d9d9",
       "ink": "#101011",
