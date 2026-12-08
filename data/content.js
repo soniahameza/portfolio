@@ -196,9 +196,9 @@ window.SITE_CONTENT = {
       "cat": "E-commerce Website Design",
       "year": "2025",
       "home": true,
-      "cover": "",
+      "cover": "uploads/cover3-142f1s.webp",
       "shots": [],
-      "about": "A visual redesign concept for Poison Drop, an online jewelry and accessories store. The project focused on refreshing the existing e-commerce experience while preserving the brand's recognizable identity and original logo. The goal was to create a cleaner, more cohesive and engaging interface through refined UI elements, improved visual hierarchy and subtle interactions.",
+      "about": "Poison Drop is an online store featuring designer jewelry and accessories, bringing together unique pieces from both independent and well-known designers.\n\nThe project explored a visual redesign of the existing e-commerce website, preserving its original logo and recognizable identity while introducing a more refined visual style, improved layout and a cleaner, more cohesive shopping experience.",
       "done": [
         "Developed visual concept",
         "Created a new interface",
