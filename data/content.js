@@ -107,7 +107,7 @@ window.SITE_CONTENT = {
     }
   ],
   "pillText": "Write me",
-  "pillUrl": "@prst_sonia",
+  "pillUrl": "https://t.me/prst_sonia",
   "email": "hamezasofiya@gmail.com",
   "contacts": [
     {
