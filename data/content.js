@@ -185,7 +185,7 @@ window.SITE_CONTENT = {
         "Already Media, Marketing & PR team"
       ],
       "link": "",
-      "linkLabel": "",
+      "linkLabel": "View case on Behance",
       "bg": "#8ec9ff",
       "ink": "#07182a",
       "art": 1
@@ -209,7 +209,7 @@ window.SITE_CONTENT = {
         "Poison Drop, independent design concept"
       ],
       "link": "",
-      "linkLabel": "",
+      "linkLabel": "View case on Behance",
       "bg": "#1d1d1f",
       "ink": "#f4f4f2",
       "art": 2
@@ -220,20 +220,20 @@ window.SITE_CONTENT = {
       "cat": "UI/UX & Branding",
       "year": "2024",
       "home": true,
-      "cover": "",
+      "cover": "uploads/cover4-5t0t0k.webp",
       "shots": [],
-      "about": "Sample text. Describe the client, the task and the idea behind the solution in two or three sentences.",
+      "about": "Bead is a mobile crypto wallet and analytics app designed to make managing digital assets simple and intuitive. It combines wallet functionality, portfolio tracking and transaction analytics in one interface.",
       "done": [
-        "Feed and stories templates",
-        "Seasonal campaigns",
-        "Photo art direction"
+        "Brand identity & logo design",
+        "UI/UX design",
+        "User flows & wireframing"
       ],
       "role": "Independent design concept",
       "team": [
         "CASE STUDY"
       ],
-      "link": "",
-      "linkLabel": "",
+      "link": "https://www.behance.net/gallery/237500121/Mobile-Crypto-Wallet-Analytics-App-Design-Bead",
+      "linkLabel": "View case on Behance",
       "bg": "#f4f4f2",
       "ink": "#101011",
       "art": 3
