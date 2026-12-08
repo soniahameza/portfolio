@@ -4,16 +4,16 @@ window.SITE_CONTENT = {
   "role": "Brand & Graphic designer",
   "city": "Minsk, Belarus",
   "hello": "Making Brand identity, graphic design & digital experiences impossible to ignore → meaningful design only",
-  "aboutTitle": "A designer with an eye for details and a mind for ideas",
-  "aboutText": "Hi, I am Sonia. I am a Brand & Graphic designer with over 3 years of experience, working at the intersection of visual communication, branding, and digital design. I aim to develop solutions where aesthetics complement functionality, and every detail serves the overarching concept.",
+  "aboutTitle": "Good design starts with good thinking",
+  "aboutText": "I believe every brand has its own voice, character, and story to tell. My goal is to translate those qualities into a visual language that feels genuine, meaningful, and easy to recognize. Because good design isn't about following trends or making things look pretty — it's about finding the right way to express what makes a brand different.",
   "stats": [
     {
       "l": "years in design",
       "n": "3+"
     },
     {
-      "l": "projects delivered",
-      "n": "40+"
+      "l": "visual inspiration",
+      "n": "∞"
     }
   ],
   "experience": [
