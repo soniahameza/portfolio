@@ -5,7 +5,7 @@ window.SITE_CONTENT = {
   "city": "Minsk, Belarus",
   "hello": "Making Brand identity, graphic design & digital experiences impossible to ignore → meaningful design only",
   "aboutTitle": "Good design starts with good thinking",
-  "aboutText": "I believe every brand has its own voice, character, and story to tell. My goal is to translate those qualities into a visual language that feels genuine, meaningful, and easy to recognize. Because good design isn't about following trends or making things look pretty — it's about finding the right way to express what makes a brand different.",
+  "aboutText": "I believe every brand has its own voice and story to tell. My goal is to translate those qualities into a visual language that feels genuine and meaningful. Good design for me is about finding the right way to express what makes a brand different.",
   "stats": [
     {
       "l": "years in design",
