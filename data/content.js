@@ -69,7 +69,7 @@ window.SITE_CONTENT = {
     {
       "author": "Mila Zenkevich, PR Lead",
       "project": "Already Media",
-      "text": "Sonya, letting you go is both sad and joyful! Working with you has been a true visual delight—every design and every idea you brought to the table hit the mark perfectly. You didn’t just grasp the essence of our brand; you infused it with your own unique visual signature. And to anyone currently looking for a designer: you’ll be incredibly lucky to have her join your team!"
+      "text": "Working with you has been a true visual delight, every design and every idea you brought to the table hit the mark perfectly. You didn’t just grasp the essence of our brand; you infused it with your own unique visual signature.  And to anyone currently looking for a designer: you’ll be incredibly lucky to have her join your team!"
     },
     {
       "author": "Client name, role",
