@@ -186,7 +186,21 @@ window.SITE_CONTENT = {
       "year": "2025-2026",
       "home": true,
       "cover": "uploads/cover2-0z001l.webp",
-      "shots": [],
+      "shots": [
+        "uploads/a1-5x002r.webp",
+        "uploads/a2-3m2u27.webp",
+        "uploads/a3-4p3t4e.webp",
+        "uploads/a4-045w4t.webp",
+        "uploads/a5-4g3b3c.webp",
+        "uploads/a6-694i3u.webp",
+        "uploads/a7-2b012r.webp",
+        "uploads/a8-6g1o1r.webp",
+        "uploads/a9-3w6l45.webp",
+        "uploads/a10-056f0m.webp",
+        "uploads/a11-1k055z.webp",
+        "uploads/a12-583t2t.webp",
+        "uploads/a13-6s0b01.webp"
+      ],
       "about": "Already Media is a tech-driven affiliate and media company with a team of 300+ people. As the company grew and evolved, its positioning and visual communication needed to grow with it.\n\nThe project focused on refreshing and developing the brand’s visual language for both internal and external communications, creating a more consistent identity across digital platforms, marketing materials and company touchpoints.",
       "done": [
         "Social Media Design",
