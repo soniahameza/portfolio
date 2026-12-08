@@ -240,11 +240,11 @@ window.SITE_CONTENT = {
     },
     {
       "slug": "steez",
-      "name": "Steez",
-      "cat": "Branding",
+      "name": "PixelPlex",
+      "cat": "Sticker Design",
       "year": "2023",
       "home": true,
-      "cover": "",
+      "cover": "uploads/cover5-0o1z11.webp",
       "shots": [],
       "about": "Sample text. Describe the client, the task and the idea behind the solution in two or three sentences.",
       "done": [
