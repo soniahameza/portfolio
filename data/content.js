@@ -225,7 +225,21 @@ window.SITE_CONTENT = {
       "year": "2025",
       "home": true,
       "cover": "uploads/cover3-142f1s.webp",
-      "shots": [],
+      "shots": [
+        "uploads/p1-165s5j.webp",
+        "uploads/p2-6l343n.webp",
+        "uploads/p3-166k4j.webp",
+        "uploads/p4-040q3n.webp",
+        "uploads/p5-0y4a2d.webp",
+        "uploads/p6-03351z.webp",
+        "uploads/p7-505s6t.webp",
+        "uploads/p8-1-313u2i.webp",
+        "uploads/p8-0q6n6m.webp",
+        "uploads/p9-1-6t232f.webp",
+        "uploads/p9-5b2l25.webp",
+        "uploads/p12-24295b.webp",
+        "uploads/p10-293a1q.webp"
+      ],
       "about": "Poison Drop is an online store featuring designer jewelry and accessories, bringing together unique pieces from both independent and well-known designers.\n\nThe project explored a visual redesign of the existing e-commerce website, preserving its original logo and recognizable identity while introducing a more refined visual style, improved layout and a cleaner, more cohesive shopping experience.",
       "done": [
         "Developed visual concept",
