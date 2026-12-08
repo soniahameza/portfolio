@@ -235,7 +235,15 @@ window.SITE_CONTENT = {
       "year": "2024",
       "home": true,
       "cover": "uploads/cover4-5t0t0k.webp",
-      "shots": [],
+      "shots": [
+        "uploads/b1-28151k.webp",
+        "uploads/b2-35636b.webp",
+        "uploads/b3-0c390h.webp",
+        "uploads/b4-416u4k.webp",
+        "uploads/b5-6p636k.webp",
+        "uploads/b6-2b6b6m.webp",
+        "uploads/b7-0q6j61.webp"
+      ],
       "about": "Bead is a mobile crypto wallet and analytics app designed to make managing digital assets simple and intuitive. It combines wallet functionality, portfolio tracking and transaction analytics in one interface.",
       "done": [
         "Brand identity & logo design",
