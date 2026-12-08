@@ -145,7 +145,21 @@ window.SITE_CONTENT = {
       "home": true,
       "cover": "uploads/cover1-685106.webp",
       "shots": [
-        "uploads/cover1-73144b.webp"
+        "uploads/cover1-73144b.webp",
+        "uploads/2-143c4k.webp",
+        "uploads/3-0v583n.webp",
+        "uploads/1-5p6s46.webp",
+        "uploads/5-0y0i2x.webp",
+        "uploads/8-122j3o.webp",
+        "uploads/6-3s4b4q.webp",
+        "uploads/4-1a4h5c.webp",
+        "uploads/7-283u41.webp",
+        "uploads/9-6q0q0p.webp",
+        "uploads/10-230g16.webp",
+        "uploads/11-204v6k.webp",
+        "uploads/12-132s5u.webp",
+        "uploads/13-416028.webp",
+        "uploads/14-3q4j12.webp"
       ],
       "about": "Vespaccino Barcelona is a Vespa rental brand based in Barcelona, offering a collection of custom-painted scooters for exploring the city. Inspired by Italian lifestyle, Dolce Vita aesthetics and the joy of slow travel, the brand combines vintage charm, art and a relaxed Mediterranean mood.",
       "done": [
