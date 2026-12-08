@@ -72,8 +72,8 @@ window.SITE_CONTENT = {
       "text": "Working with you has been a true visual delight, every design and every idea you brought to the table hit the mark perfectly. You didn’t just grasp the essence of our brand; you infused it with your own unique visual signature.  And to anyone currently looking for a designer: you’ll be incredibly lucky to have her join your team!"
     },
     {
-      "author": "Alex, NDA",
-      "project": "Pixelplex",
+      "author": "Alex, founder",
+      "project": "NDA",
       "text": "Working with Sonya on our visual direction was a great experience. She’s incredibly proactive, always brings fresh ideas to the table, and has a real talent for turning my thoughts and sometimes vague ideas into exactly the visuals I had in mind. It was a pleasure working together, and I’d love to stay in touch for future projects!"
     }
   ],
