@@ -294,8 +294,19 @@ window.SITE_CONTENT = {
       "cat": "Sticker Design",
       "year": "2023",
       "home": true,
-      "cover": "uploads/cover5-0o1z11.webp",
-      "shots": [],
+      "cover": "uploads/a1-59480q.webp",
+      "shots": [
+        "uploads/a1-444w5k.webp",
+        "uploads/a2-4k3y2g.webp",
+        "uploads/a3-0p6v4y.webp",
+        "uploads/a1-1-5k3v0j.webp",
+        "uploads/a2-1-1r3f23.webp",
+        "uploads/a3-1-2t6m2n.webp",
+        "uploads/a1-2-36233l.webp",
+        "uploads/a3-2-626e2a.webp",
+        "uploads/a2-2-506o1q.webp",
+        "uploads/a1-3-37234f.webp"
+      ],
       "about": "Sample text. Describe the client, the task and the idea behind the solution in two or three sentences.",
       "done": [
         "Key visual",
