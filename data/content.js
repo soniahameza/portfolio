@@ -315,8 +315,8 @@ window.SITE_CONTENT = {
       "team": [
         "Marketing Team, Lead Designer."
       ],
-      "link": "",
-      "linkLabel": "",
+      "link": "https://www.behance.net/gallery/214356531/Brand-Identity-for-Blockchain-Company-Pixelplex",
+      "linkLabel": "View case on Behance",
       "bg": "#28465f",
       "ink": "#d9eeff",
       "art": 4
