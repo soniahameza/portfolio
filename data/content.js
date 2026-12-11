@@ -102,7 +102,7 @@ window.SITE_CONTENT = {
         "✦ Ongoing collaboration and communication",
         "✦ Available any day, whenever a new task comes up"
       ],
-      "price": "$500",
+      "price": "$1800",
       "title": "Monthly Design Support"
     }
   ],
