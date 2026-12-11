@@ -307,17 +307,13 @@ window.SITE_CONTENT = {
         "uploads/a2-2-506o1q.webp",
         "uploads/a1-3-37234f.webp"
       ],
-      "about": "Sample text. Describe the client, the task and the idea behind the solution in two or three sentences.",
+      "about": "Pixelplex is an IT development company specializing in blockchain technology and cryptocurrency solutions. The company builds digital products and provides software development services within the Web3 and fintech industries.",
       "done": [
-        "Key visual",
-        "Outdoor and print",
-        "Digital formats"
+        "Marketing design and development of a new brand identity, including visual communication across marketing channels."
       ],
-      "role": "Art direction and design.",
+      "role": "Junior Graphic Designer",
       "team": [
-        "Designer (me)",
-        "Illustrator",
-        "Print manager"
+        "Marketing Team, Lead Designer."
       ],
       "link": "",
       "linkLabel": "",
